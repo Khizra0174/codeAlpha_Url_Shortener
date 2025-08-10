@@ -1,0 +1,22 @@
+{
+  "name": "codealpha_url_shortener",
+  "version": "1.0.0",
+  "description": "Simple URL Shortener that accepts long URLs and generate a unique short code. ",
+  "main": "index.js",
+  "scripts": {
+    "devStart": "nodemon index.js"
+  },
+  "author": "khizra-jamshaid",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.16.1",
+    "nanoid": "^5.1.5",
+    "shortid": "^2.2.17"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
