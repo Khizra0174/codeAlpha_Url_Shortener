@@ -1,5 +1,5 @@
 {
-  "name": "codealpha_url_shortener",
+  "name": "url_shortener",
   "version": "1.0.0",
   "description": "Simple URL Shortener that accepts long URLs and generate a unique short code. ",
   "main": "index.js",

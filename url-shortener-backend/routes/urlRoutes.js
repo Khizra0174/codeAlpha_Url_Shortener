@@ -4,7 +4,6 @@ const router = express.Router();
 const Url = require('../models/url')
 const {nanoid} = require('nanoid');
 
-
 router.post("/",async(req,res)=>{
     try{
         const {originalUrl} = req.body;
